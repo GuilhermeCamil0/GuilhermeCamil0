@@ -1,49 +1,52 @@
+<!-- Banner Superior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,30,40&height=180&section=header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:4c1d95&height=140&section=header" alt="Banner" />
 </p>
 
 <h2 align="center">Desenvolvedor de Software | Ciência da Computação</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/guilherme-camilo-5977a035b" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:seu-email@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:guilhermeocamilo@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
 ---
 
-### 🙋‍♂️ Sobre mim
+### 👨‍💻 Sobre mim
 
-<table width="100%">
+<table>
   <tr>
-    <td width="65%">
-      Sou estudante do 7º semestre de <b>Ciência da Computação no IFCE (Campus Iguatu)</b> e curso também Licenciatura em Matemática na Estácio. Tenho foco no desenvolvimento de soluções web e estou sempre em busca de aprimorar minhas habilidades.
-      <br><br>
-      <b>📚 O que estou estudando atualmente:</b>
+    <td width="68%" valign="top">
+      <p>
+        Sou estudante do 7º semestre de <strong>Ciência da Computação no IFCE (Campus Iguatu)</strong> e graduando em <strong>Licenciatura em Matemática</strong> pela Estácio. Tenho foco no desenvolvimento de aplicações web Full Stack, construindo interfaces responsivas e APIs organizadas.
+      </p>
+      <p><strong>📚 Estudando atualmente:</strong></p>
       <ul>
-        <li>💻 Desenvolvimento Full Stack (Geração Tech 4.0 - <i>Em andamento</i>)</li>
-        <li>☕ Java (Capacita Brasil - <i>Em andamento</i>)</li>
-        <li>🚀 Construindo o <b>Bebidas Express</b>, um e-commerce moderno integrado com Supabase.</li>
+        <li>💻 Desenvolvimento Full Stack (<strong>Geração Tech 4.0</strong>)</li>
+        <li>☕ Programação Orientada a Objetos com <strong>Java</strong> (<strong>Capacita Brasil</strong>)</li>
+        <li>🚀 Evoluindo projetos práticos com <strong>React</strong>, <strong>Node.js</strong>, <strong>MySQL</strong> e <strong>Supabase</strong></li>
       </ul>
     </td>
-    <td width="35%" align="center">
-      <img src="perfil-github.jpg" width="180px" style="border-radius: 50%;" />
+    <td width="32%" align="center" valign="middle">
+      <img src="./foto-perfil.jpg" width="220" style="border-radius: 10px;" alt="foto-perfil.jpg" />
     </td>
   </tr>
 </table>
 
-----
+---
 
 ### 🛠️ Stack e Tecnologias
 
-| Front-end | Back-end & Banco de Dados | Outros Conhecimentos |
+| Front-end | Back-end & Banco de Dados | Ferramentas & Outros |
 | :---: | :---: | :---: |
-| React | Supabase | Python / PyOpenGL |
-| JavaScript | Java *(Estudando)* | Git & GitHub |
-| HTML5 & CSS3 | Lógica e Estrutura de Dados | Engenharia de Requisitos (UML) |
+| React & Vite | Node.js & Express | Git & GitHub |
+| JavaScript (ES6+) | Java *(POO)* | Jest & Supertest |
+| HTML5 & CSS3 | MySQL & Sequelize | Swagger & JWT |
+| Interfaces Responsivas | Supabase | Python / Lógica de Programação |
 
 ---
 
@@ -51,17 +54,30 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <b>🛒 Bebidas Express</b> (Em Desenvolvimento)<br>
-      Plataforma de e-commerce voltada para o armazenamento e venda de bebidas. Focada em uma interface responsiva e gerenciamento eficiente de dados.<br><br>
-      <code>React</code> <code>JavaScript</code> <code>HTML/CSS</code> <code>Supabase</code><br><br>
-      🔗 <a href="LINK_DO_REPOSITORIO_BEBIDAS_EXPRESS">Ver repositório</a>
+    <td width="50%" valign="top">
+      <h4>🛍️ Digital Store — E-commerce Full Stack</h4>
+      <p>
+        Aplicação completa de e-commerce com front-end em <strong>React e Vite</strong> e API RESTful em <strong>Node.js/Express</strong> (padrão MVC), persistência em <strong>MySQL</strong> com Sequelize, autenticação JWT, documentação em Swagger e testes automatizados.
+      </p>
+      <p>
+        <code>React</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>Sequelize</code> <code>JWT</code>
+      </p>
+      <p>
+        🌐 <a href="https://digital-store-plum-nu.vercel.app" target="_blank">Ver projeto online</a> •
+        🔗 <a href="https://github.com/GuilhermeCamil0?tab=repositories" target="_blank">Ver repositório</a>
+      </p>
     </td>
-    <td width="50%">
-      <b>📚 SGAP - Sistema de Achados e Perdidos</b><br>
-      Projeto acadêmico focado na elicitação, documentação de requisitos e criação de diagramas UML para um sistema de gerenciamento interno.<br><br>
-      <code>Engenharia de Software</code> <code>UML</code> <code>Documentação</code><br><br>
-      🔗 <a href="LINK_DO_REPOSITORIO_SGAP">Ver repositório</a>
+    <td width="50%" valign="top">
+      <h4>🛒 Bebidas Express <em>(Em Desenvolvimento)</em></h4>
+      <p>
+        Plataforma web voltada para armazenamento, gestão e venda de bebidas. Focada em uma interface limpa, responsiva e gerenciamento eficiente de dados em tempo real.
+      </p>
+      <p>
+        <code>React</code> <code>JavaScript</code> <code>HTML5/CSS3</code> <code>Supabase</code>
+      </p>
+      <p>
+        🔗 <a href="https://github.com/GuilhermeCamil0?tab=repositories" target="_blank">Ver repositório</a>
+      </p>
     </td>
   </tr>
 </table>
@@ -71,7 +87,7 @@
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GuilhermeCamil0&theme=tokyonight&hide_border=true&background=161b22" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=GuilhermeCamil0&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -79,9 +95,14 @@
 ### 🐍 Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GuilhermeCamil0/GuilhermeCamil0/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GuilhermeCamil0/GuilhermeCamil0/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GuilhermeCamil0/GuilhermeCamil0/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/GuilhermeCamil0/GuilhermeCamil0/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </p>
 
+<!-- Banner Inferior -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,20,30,40&height=120&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:4c1d95&height=100&section=footer" alt="Footer" />
 </p>
